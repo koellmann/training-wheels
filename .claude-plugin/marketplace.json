@@ -1,0 +1,11 @@
+{
+  "name": "training-wheels",
+  "owner": { "name": "Mark Koellmann" },
+  "plugins": [
+    {
+      "name": "training-wheels",
+      "source": "./",
+      "description": "Teach an AI agent a real task the way you teach a kid to ride a bike: real road, someone running alongside, training wheels off one at a time."
+    }
+  ]
+}

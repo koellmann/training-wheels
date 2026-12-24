@@ -1,0 +1,8 @@
+{
+  "name": "training-wheels",
+  "description": "Teach an AI agent a real task the way you teach a kid to ride a bike: real road, someone running alongside, training wheels off one at a time.",
+  "version": "1.0.0",
+  "author": { "name": "Mark Koellmann", "url": "https://github.com/koellmann" },
+  "repository": "https://github.com/koellmann/training-wheels",
+  "license": "MIT"
+}
