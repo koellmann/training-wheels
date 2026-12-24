@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" alt="A dad runs beside a small robot learning to ride a bike with training wheels" width="640">
+  <img src="assets/hero.png" alt="A dad runs beside a kid learning to ride a bike with training wheels" width="640">
 </p>
 
 <h1 align="center">Training Wheels</h1>
